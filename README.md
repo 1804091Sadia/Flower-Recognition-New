@@ -34,6 +34,10 @@ Training accuracy at epoch 10 was 87.4%, close to the validation accuracy, so th
 2. Open `Flower_Recognition_F.ipynb` in Google Colab (a GPU runtime is recommended) and set `data_dir` to the extracted folder.
 3. Run all cells.
 
+## License
+
+The code is released under the [MIT License](LICENSE). The flower_photos dataset is not included and keeps its own licence.
+
 ## Author
 
 **Sadia Islam Nova** · [Portfolio](https://1804091sadia.github.io) · [LinkedIn](https://www.linkedin.com/in/sadia-islam-nova)
